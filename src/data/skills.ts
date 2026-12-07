@@ -5,16 +5,7 @@ export const skills: { category: string; icon: string; items: string[] }[] = [
   {
     category: 'AI Engineering',
     icon: 'sparkles',
-    items: [
-      'Claude Code',
-      'Cursor',
-      'OpenAI Codex',
-      'Multi-agent workflows',
-      'Claude / OpenAI / Gemini APIs',
-      'Prompt & pipeline design',
-      'AI image & voice generation',
-      'Stable Diffusion',
-    ],
+    items: ['Claude API', 'OpenAI API (text & images)', 'Multi-agent workflows', 'Claude Code', 'Cursor', 'OpenAI Codex', 'Workflow automation', 'Custom productivity tooling'],
   },
   {
     category: 'Languages',
@@ -24,44 +15,26 @@ export const skills: { category: string; icon: string; items: string[] }[] = [
   {
     category: 'Game & Simulation',
     icon: 'cube',
-    items: [
-      'Unity 3D',
-      'Gameplay systems',
-      'Animation pipelines',
-      'Combat & training simulation',
-      'AI behaviours',
-      'Performance optimization',
-    ],
+    items: ['Unity 3D', 'Gameplay systems', 'Animation systems', 'Combat simulations', 'AI behaviours'],
   },
   {
     category: 'Frontend',
     icon: 'layout',
-    items: ['React', 'Next.js', 'Vite', 'Tailwind CSS', 'PWA & Web Push', 'TanStack Query', 'Zustand', 'i18n / RTL'],
+    items: ['React', 'Next.js', 'Vite', 'Tailwind CSS', 'Zustand', 'PWAs'],
   },
   {
     category: 'Backend & Data',
     icon: 'server',
-    items: [
-      'Node.js',
-      'Fastify',
-      'Socket.IO',
-      'FastAPI',
-      'Prisma',
-      'PostgreSQL',
-      'SQLite',
-      'Redis',
-      'REST API design',
-      'Zod contracts',
-    ],
+    items: ['Node.js', 'Fastify', 'FastAPI', 'Socket.IO', 'Prisma', 'SQLAlchemy', 'PostgreSQL', 'Redis (Upstash)', 'REST APIs'],
   },
   {
     category: 'Computer Vision & ML',
     icon: 'eye',
-    items: ['OpenCV', 'Pose estimation', 'AI-assisted workflows'],
+    items: ['OpenCV', 'Pose estimation', 'Stable Diffusion', 'AI-assisted workflows'],
   },
   {
-    category: 'DevOps & Tools',
+    category: 'Tools',
     icon: 'tool',
-    items: ['Git', 'GitHub Actions', 'Vercel', 'Render', 'Neon', 'Vitest', 'Playwright', 'Base44', 'Photoshop', 'Adobe Firefly'],
+    items: ['Git', 'Vercel', 'GitHub Actions', 'ffmpeg', 'LinkedIn API', 'Photoshop', 'Adobe Firefly', 'Clipchamp', 'InShot'],
   },
 ];

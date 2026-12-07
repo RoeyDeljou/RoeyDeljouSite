@@ -5,7 +5,7 @@
 export const profile = {
   name: 'Roey Deljou',
   firstName: 'Roey',
-  title: 'Software Engineer · Unity & Full-Stack · AI-Native Developer',
+  title: 'Full-Stack Software Engineer · AI Engineering · Unity & C#',
   // Short line under your name in the hero.
   tagline:
     'I build real-time simulations, games and production web platforms — and I ship them fast by engineering with AI agents, not just alongside them.',
